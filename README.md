@@ -28,7 +28,7 @@ Downloads radiation monitoring station data across Europe (Czechia, Slovakia, Po
 
 **Download:** [rmn_data_loader_QGIS3.zip](https://github.com/juhele/QGIS-Plugins/blob/main/rmn_data_loader_QGIS3.zip)
 
-<img src="images/czechrad_cleaner.png" alt="screenshot of QGIS Czechrad cleaner plugin panel" width="800"/>
+<img src="images/RMN_Loader.png" alt="screenshot of QGIS RMN Loader plugin panel" width="800"/>
 
 * Support for CzechRad / Safecast data imported using RadiationToolbox QGIS plugin
 * Detecting data with "wrong GPS" - eg. high HDOP outliers
