@@ -63,6 +63,8 @@ Todo:
 * implementing French TELERAY data from ASNR - I was told there should be an data API till the end of 2026
 ## Data Disclaimer & Terms of Use
 
+## Data Disclaimer & Terms of Use
+
 > [!IMPORTANT]
 > **Fair Use Notice:**  
 > The **RMN Data Loader** plugin retrieves publicly accessible ambient radiation monitoring data published by various national authorities and monitoring networks. The retrieval and visualization of these datasets within QGIS for non-commercial informational, educational, and research purposes are considered **fair use**.
@@ -82,7 +84,7 @@ Todo:
 * **Consultation Required:** If you intend to use, republish, redistribute, mirror, aggregate, or analyze these data **beyond local visualization within QGIS** (including academic publications, public web dashboards, automated data pipelines, or commercial services), you are **required to consult and obtain prior explicit permission from the respective service operators** in compliance with their official terms of service and licensing conditions.
 
 ### Warranty & Liability Disclaimer
-Neither the plugin authors nor the contributing monitoring organizations guarantee the completeness, accuracy, real-time availability, or uninterrupted operation of the remote endpoints. The plugin is provided
+Neither the plugin authors nor the contributing monitoring organizations guarantee the completeness, accuracy, real-time availability, or uninterrupted operation of the remote endpoints. The plugin is provided "as is", without warranty of any kind. Users rely on the provided data at their own risk, and the authors assume no liability for any direct, indirect, or consequential damages resulting from decisions made based on these measurements.
 
 ## CzechRad cleaner
 
