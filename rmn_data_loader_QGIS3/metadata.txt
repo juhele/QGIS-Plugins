@@ -1,0 +1,17 @@
+[general]
+name=RMN Data Loader
+qgisMinimumVersion=3.28
+qgisMaximumVersion=3.99
+description=Radiation Monitoring Networks Data Loader – downloads live dose-rate station data from national early warning networks.
+version=1.0.0
+author=Jan Helebrant
+email=czechrad@suro.cz
+about=Downloads radiation monitoring station data across Europe (Czechia, Slovakia, Poland, Ukraine, Germany, Austria, Hungary etc.) into unified vector layers.
+tracker=https://github.com/juhele/QGIS-Plugins/issues
+repository=https://github.com/juhele/QGIS-Plugins
+tags=radiation,monitoring,gamma,dose-rate,nuclear,safety,radioactivity,emergency
+category=Vector
+icon=icon.png
+experimental=False
+deprecated=False
+license=CC0 1.0 Universal / MIT
