@@ -30,11 +30,7 @@ Downloads radiation monitoring station data across Europe (Czechia, Slovakia, Po
 
 <img src="images/RMN_Loader.png" alt="screenshot of QGIS RMN Loader plugin panel" width="800"/>
 
-Zde je strukturovaný přehled v angličtině (připravený v Markdown formátu), který můžete přímo vložit do `README.md` na GitHubu:
 
----
-
-```markdown
 ## Supported Radiation Monitoring Networks
 
 The plugin currently integrates automated data download and symbology unification for stationary early warning networks across 7 European countries:
@@ -62,11 +58,8 @@ The plugin currently integrates automated data download and symbology unificatio
   * **CzechRad (Default):** 10-class detailed color scale designed for background radiation fluctuation monitoring (0.05–0.30 µSv/h) up to emergency thresholds (> 10 µSv/h), including a dedicated gray class (`#808080`) for stations with missing/offline data (`No data`).
   * **Service Default Styles:** Optional native scales available for Czechia (SVZ 3-color), Poland (PAA), Germany (BfS 8-class), and Ukraine (SaveEcoBot).
 
-```
-
 Todo:
-* enable deleting data
-* implement zooming to selected features after going to next step
+* upgrade for QGIS 4.x
 
 ## CzechRad cleaner
 
