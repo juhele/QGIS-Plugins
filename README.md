@@ -22,7 +22,7 @@ Or just go to the main QGIS menu toolbar and choose *Settings / User Profiles / 
 
 If you have QGIS running, close it and restart it. If you do not see a new icon in QGIS toolbar, then check the plugin manager.
 
-## RMN Data Loade (Radiation Monitoring Networks Data Loader – downloads live dose-rate station data from national early warning networks)
+## RMN Data Loader (Radiation Monitoring Networks Data Loader – downloads live dose-rate station data from national early warning networks)
 
 Downloads radiation monitoring station data across Europe (Czechia, Slovakia, Poland, Ukraine, Germany, Austria, Hungary etc.) into unified vector layers.
 
