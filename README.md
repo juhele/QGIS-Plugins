@@ -61,7 +61,6 @@ The plugin currently integrates automated data download and symbology unificatio
 Todo:
 * upgrade for QGIS 4.x
 * implementing French TELERAY data from ASNR - I was told there should be an data API till the end of 2026
-## Data Disclaimer & Terms of Use
 
 ## Data Disclaimer & Terms of Use
 
