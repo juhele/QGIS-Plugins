@@ -30,12 +30,39 @@ Downloads radiation monitoring station data across Europe (Czechia, Slovakia, Po
 
 <img src="images/RMN_Loader.png" alt="screenshot of QGIS RMN Loader plugin panel" width="800"/>
 
-* Support for CzechRad / Safecast data imported using RadiationToolbox QGIS plugin
-* Detecting data with "wrong GPS" - eg. high HDOP outliers
-* Detecting low speed clusters (stops, user forgot to switch off the detector at home etc.)
-* Implemented changes to avoid from crashing QGIS when no valid Safecast/CzechRad layer is selected
-* Embedded default symbology (dose rate classes)
-* Known bugs: current version still unable to delete the points - you need to use RadiationToolbox button for this task
+Zde je strukturovaný přehled v angličtině (připravený v Markdown formátu), který můžete přímo vložit do `README.md` na GitHubu:
+
+---
+
+```markdown
+## Supported Radiation Monitoring Networks
+
+The plugin currently integrates automated data download and symbology unification for stationary early warning networks across 7 European countries:
+
+| Country | Operator / Service | Data Source / Protocol | Original Unit | Available Styles |
+| :--- | :--- | :--- | :---: | :--- |
+| **Czechia** | **SÚJB / MonRas**<br>State Office for Nuclear Safety | WFS (GeoServer) / GeoJSON | nSv/h | • CzechRad colors (10 classes)<br>• SVZ 3-color (Service default) |
+| **Slovakia** | **SHMÚ**<br>Slovak Hydrometeorological Institute | Web GeoJSON endpoint + HTML timestamps | nSv/h | • CzechRad colors (10 classes) |
+| **Poland** | **PAA**<br>National Atomic Energy Agency | WFS (GeoServer) / GeoJSON<br>(PMS + IMGW automatic stations) | µSv/h | • CzechRad colors (10 classes)<br>• PAA default colors (Service default) |
+| **Germany** | **BfS / ODL-Info**<br>Federal Office for Radiation Protection | WFS (GeoServer) / GeoJSON<br>(~1,700 stations, 1h mean values) | µSv/h | • CzechRad colors (10 classes)<br>• BfS default colors (Service default) |
+| **Austria** | **BMLUK**<br>Federal Ministry / Strahlenfrühwarnsystem | HTML table parsing (`mb.strahlenschutz.gv.at`)<br>+ bundled stationary coordinate database | nSv/h | • CzechRad colors (10 classes) |
+| **Hungary** | **BM OKF / Katasztrófavédelem**<br>National Directorate General for Disaster Management | JSON data feed (`RAD.json`)<br>(~160 automatic monitoring stations) | nSv/h | • CzechRad colors (10 classes) |
+| **Ukraine** | **SaveEcoBot / SaveDnipro**<br>Citizen science & institutional sensor network | JSON map storage feed + metadata cache (`stations.csv`) | nSv/h / µSv/h | • CzechRad colors (10 classes)<br>• SaveEcoBot default colors (Service default) |
+
+---
+
+### Key Data Normalization Features
+
+* **Unified CRS:** All stations are created as point vector layers in standard WGS 84 (`EPSG:4326`).
+* **Unified Attribute Standards:**
+  * All measurements are converted to dose rate in **microsieverts per hour** (`doserate_uSvh`, µSv/h).
+  * Measurement times are normalized to ISO 8601 UTC strings (`YYYY-MM-DDTHH:MM:SSZ`).
+* **Symbology Standards:**
+  * Consistent **triangle markers** across all networks.
+  * **CzechRad (Default):** 10-class detailed color scale designed for background radiation fluctuation monitoring (0.05–0.30 µSv/h) up to emergency thresholds (> 10 µSv/h), including a dedicated gray class (`#808080`) for stations with missing/offline data (`No data`).
+  * **Service Default Styles:** Optional native scales available for Czechia (SVZ 3-color), Poland (PAA), Germany (BfS 8-class), and Ukraine (SaveEcoBot).
+
+```
 
 Todo:
 * enable deleting data
