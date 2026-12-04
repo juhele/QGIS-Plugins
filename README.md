@@ -61,6 +61,28 @@ The plugin currently integrates automated data download and symbology unificatio
 Todo:
 * upgrade for QGIS 4.x
 * implementing French TELERAY data from ASNR - I was told there should be an data API till the end of 2026
+## Data Disclaimer & Terms of Use
+
+> [!IMPORTANT]
+> **Fair Use Notice:**  
+> The **RMN Data Loader** plugin retrieves publicly accessible ambient radiation monitoring data published by various national authorities and monitoring networks. The retrieval and visualization of these datasets within QGIS for non-commercial informational, educational, and research purposes are considered **fair use**.
+
+### Intellectual Property & Data Ownership
+* All rights, titles, and interests in the underlying measurements, databases, station metadata, and organizational trademarks remain the exclusive property of the respective national radiation monitoring operators and public authorities:
+  * **Czechia:** State Office for Nuclear Safety (SÚJB / MonRas)
+  * **Slovakia:** Slovak Hydrometeorological Institute (SHMÚ)
+  * **Poland:** National Atomic Energy Agency (PAA)
+  * **Germany:** Federal Office for Radiation Protection (BfS / ODL-Info)
+  * **Austria:** Federal Ministry for Climate Action, Environment, Energy, Mobility, Innovation and Technology (BMK / BMLUK)
+  * **Hungary:** National Directorate General for Disaster Management (BM OKF / Katasztrófavédelem)
+  * **Ukraine:** SaveDnipro NGO / SaveEcoBot citizen monitoring platform
+
+### Requirements for Subsequent Data Use
+* **Local QGIS Visualization Only:** Retrieval via this plugin does not convey, transfer, or imply any license, redistribution, publication, or commercial exploitation rights to the end user.
+* **Consultation Required:** If you intend to use, republish, redistribute, mirror, aggregate, or analyze these data **beyond local visualization within QGIS** (including academic publications, public web dashboards, automated data pipelines, or commercial services), you are **required to consult and obtain prior explicit permission from the respective service operators** in compliance with their official terms of service and licensing conditions.
+
+### Warranty & Liability Disclaimer
+Neither the plugin authors nor the contributing monitoring organizations guarantee the completeness, accuracy, real-time availability, or uninterrupted operation of the remote endpoints. The plugin is provided
 
 ## CzechRad cleaner
 
