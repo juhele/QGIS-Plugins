@@ -26,7 +26,7 @@ If you have QGIS running, close it and restart it. If you do not see a new icon 
 
 Downloads radiation monitoring station data across Europe (Czechia, Slovakia, Poland, Ukraine, Germany, Austria, Hungary etc.) into unified vector layers.
 
-**Download:** [rmn_data_loader_QGIS3.zip](https://github.com/juhele/QGIS-Plugins/blob/main/rmn_data_loader_QGIS3.zip)
+**Download:** [rmn_data_loader_v1.1.4.zip](https://github.com/juhele/QGIS-Plugins/blob/main/rmn_data_loader_v1.1.4.zip) (both QGIS 3 and 4 supported)
 
 <img src="images/RMN_Loader.png" alt="screenshot of QGIS RMN Loader plugin panel" width="800"/>
 
@@ -58,9 +58,16 @@ The plugin currently integrates automated data download and symbology unificatio
   * **CzechRad (Default):** 10-class detailed color scale designed for background radiation fluctuation monitoring (0.05–0.30 µSv/h) up to emergency thresholds (> 10 µSv/h), including a dedicated gray class (`#808080`) for stations with missing/offline data (`No data`).
   * **Service Default Styles:** Optional native scales available for Czechia (SVZ 3-color), Poland (PAA), Germany (BfS 8-class), and Ukraine (SaveEcoBot).
 
-Todo:
+
+### Changelog
+* code updated to support both QGIS 3 and QGIS 4.x
+* version 1.1.4: added proxy support (switched from urllib to QgsNetworkAccessManager)
+
+
+### Todo:
 * upgrade for QGIS 4.x
 * implementing French TELERAY data from ASNR - I was told there should be an data API till the end of 2026
+* adding more countries - possibly Belgium, USA
 
 ## Data Disclaimer & Terms of Use
 
