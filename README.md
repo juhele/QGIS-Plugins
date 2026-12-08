@@ -63,6 +63,7 @@ The plugin currently integrates automated data download and symbology unificatio
 * code updated to support both QGIS 3 and QGIS 4.x
 * version 1.1.4: added proxy support (switched from urllib to QgsNetworkAccessManager)
 * version 1.1.5: fixed some Qt6 issues and some SSL exeptions
+* version 1.1.6: fixed additional Qt6 issues
 
 
 ### Todo:
