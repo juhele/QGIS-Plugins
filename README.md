@@ -26,7 +26,7 @@ If you have QGIS running, close it and restart it. If you do not see a new icon 
 
 Downloads radiation monitoring station data across Europe (Czechia, Slovakia, Poland, Ukraine, Germany, Austria, Hungary etc.) into unified vector layers.
 
-**Download:** [rmn_data_loader_v1.1.4.zip](https://github.com/juhele/QGIS-Plugins/blob/main/rmn_data_loader_v1.1.4.zip) (both QGIS 3 and 4 supported)
+**Download:** [rmn_data_loader_v1.1.5.zip](https://github.com/juhele/QGIS-Plugins/blob/main/rmn_data_loader_v1.1.5.zip) (both QGIS 3 and 4 supported)
 
 <img src="images/RMN_Loader.png" alt="screenshot of QGIS RMN Loader plugin panel" width="800"/>
 
